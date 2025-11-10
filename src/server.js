@@ -47,8 +47,8 @@ const PORT = process.env.PORT || 3000;
 
     // 4️⃣ Crear admin si no existe (solo en dev)
     if (process.env.NODE_ENV !== 'production') {
-      const adminEmail = process.env.ADMIN_EMAIL || 'admin@iscoconaga.com';
-      const adminPass = process.env.ADMIN_PASS || 'admin123';
+      const adminEmail = process.env.ADMIN_EMAIL || 'guadalupe.solorzano@municajamarca.gob.pe';
+      const adminPass = process.env.ADMIN_PASS || 'RíoAndino_739#';
       const adminUser = await db.User.findOne({ where: { email: adminEmail } });
       if (!adminUser) {
         await db.User.create({ email: adminEmail, password: adminPass, role: 'admin' });
